@@ -1,0 +1,160 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 1377 >>
+stream
+BT /F1 16 Tf 0 0 0 rg 120 790 Td (C4 Level 1 - Context \(Tasks Management System\)) Tj ET
+q 0.2 0.2 0.2 RG 0.85 0.91 0.98 rg 1 w 60 500 230 120 re B Q
+BT /F1 11 Tf 0 0 0 rg 70 600 Td (User \(Task Manager\) [Person]) Tj ET
+BT /F1 9 Tf 0 0 0 rg 70 582 Td (Creates, views, updates,) Tj ET
+BT /F1 9 Tf 0 0 0 rg 70 569 Td (and deletes tasks.) Tj ET
+q 0.2 0.2 0.2 RG 1.0 0.95 0.8 rg 1 w 370 500 270 120 re B Q
+BT /F1 11 Tf 0 0 0 rg 380 600 Td (Client \(Web/Postman/curl\) [External App]) Tj ET
+BT /F1 9 Tf 0 0 0 rg 380 582 Td (Interface used by the user) Tj ET
+BT /F1 9 Tf 0 0 0 rg 380 569 Td (to send CRUD requests.) Tj ET
+q 0.2 0.2 0.2 RG 0.84 0.91 0.83 rg 1 w 300 250 340 160 re B Q
+BT /F1 11 Tf 0 0 0 rg 310 390 Td (Tasks Management System [Software System]) Tj ET
+BT /F1 9 Tf 0 0 0 rg 310 372 Td (Provides CRUD API for tasks.) Tj ET
+BT /F1 9 Tf 0 0 0 rg 310 359 Td (Stores data in PostgreSQL.) Tj ET
+BT /F1 9 Tf 0 0 0 rg 310 346 Td (Uses Redis for caching.) Tj ET
+BT /F1 9 Tf 0 0 0 rg 310 333 Td ( ) Tj ET
+q 0.2 0.2 0.2 RG 1 w 290 560 m 370 560 l S 370 560 m 363.14 564.12 l S 370 560 m 363.14 555.88 l S Q
+BT /F1 9 Tf 0 0 0 rg 305 568 Td (Uses) Tj ET
+q 0.2 0.2 0.2 RG 1 w 505 500 m 490 410 l S 490 410 m 495.19 416.08 l S 490 410 m 487.06 417.44 l S Q
+BT /F1 9 Tf 0 0 0 rg 510 460 Td (HTTP/JSON CRUD) Tj ET
+BT /F1 9 Tf 0 0 0 rg 510 447 Td (\(GET/POST/PUT/DELETE /tasks\)) Tj ET
+endstream
+endobj
+3 0 obj
+<< /Length 2296 >>
+stream
+BT /F1 16 Tf 0 0 0 rg 100 790 Td (C4 Level 2 - Container \(Tasks Management System\)) Tj ET
+q 0.5 0.5 0.5 RG 1 1 1 rg 1 w 250 110 650 630 re B Q
+BT /F1 10 Tf 0 0 0 rg 260 725 Td (Tasks Management System \(boundary\)) Tj ET
+q 0.2 0.2 0.2 RG 1.0 0.95 0.8 rg 1 w 20 450 190 110 re B Q
+BT /F1 11 Tf 0 0 0 rg 30 540 Td (Client [Container]) Tj ET
+BT /F1 9 Tf 0 0 0 rg 30 522 Td (Web/Mobile/Postman) Tj ET
+BT /F1 9 Tf 0 0 0 rg 30 509 Td (Sends CRUD requests.) Tj ET
+q 0.2 0.2 0.2 RG 0.85 0.91 0.98 rg 1 w 290 440 220 130 re B Q
+BT /F1 11 Tf 0 0 0 rg 300 550 Td (API Gateway / Load Balancer) Tj ET
+BT /F1 9 Tf 0 0 0 rg 300 532 Td ([Container: Nginx/Traefik]) Tj ET
+BT /F1 9 Tf 0 0 0 rg 300 519 Td (Single entry point,) Tj ET
+BT /F1 9 Tf 0 0 0 rg 300 506 Td (routes/balances requests.) Tj ET
+q 0.2 0.2 0.2 RG 0.84 0.91 0.83 rg 1 w 580 440 240 130 re B Q
+BT /F1 11 Tf 0 0 0 rg 590 550 Td (Tasks API Service) Tj ET
+BT /F1 9 Tf 0 0 0 rg 590 532 Td ([Container: .NET 9 API]) Tj ET
+BT /F1 9 Tf 0 0 0 rg 590 519 Td (Handles CRUD requests,) Tj ET
+BT /F1 9 Tf 0 0 0 rg 590 506 Td (business logic.) Tj ET
+q 0.2 0.2 0.2 RG 0.97 0.81 0.8 rg 1 w 520 180 180 130 re B Q
+BT /F1 11 Tf 0 0 0 rg 530 290 Td (PostgreSQL) Tj ET
+BT /F1 9 Tf 0 0 0 rg 530 272 Td ([Container: postgres:16]) Tj ET
+BT /F1 9 Tf 0 0 0 rg 530 259 Td (Main task storage.) Tj ET
+BT /F1 9 Tf 0 0 0 rg 530 246 Td (Volume: db_data) Tj ET
+q 0.2 0.2 0.2 RG 0.88 0.84 0.9 rg 1 w 740 180 180 130 re B Q
+BT /F1 11 Tf 0 0 0 rg 750 290 Td (Redis Cache) Tj ET
+BT /F1 9 Tf 0 0 0 rg 750 272 Td ([Container: Redis]) Tj ET
+BT /F1 9 Tf 0 0 0 rg 750 259 Td (Caches task lists / by id.) Tj ET
+BT /F1 9 Tf 0 0 0 rg 750 246 Td (Reduces DB load.) Tj ET
+q 0.2 0.2 0.2 RG 1 w 210 505 m 290 505 l S 290 505 m 283.14 509.12 l S 290 505 m 283.14 500.88 l S Q
+BT /F1 9 Tf 0 0 0 rg 220 513 Td (HTTPS/HTTP) Tj ET
+q 0.2 0.2 0.2 RG 1 w 510 505 m 580 505 l S 580 505 m 573.14 509.12 l S 580 505 m 573.14 500.88 l S Q
+BT /F1 9 Tf 0 0 0 rg 515 513 Td (HTTP /tasks) Tj ET
+q 0.2 0.2 0.2 RG 1 w 640 440 m 620 310 l S 620 310 m 625.12 316.15 l S 620 310 m 616.97 317.40 l S Q
+BT /F1 9 Tf 0 0 0 rg 560 370 Td (SQL read/write) Tj ET
+q 0.2 0.2 0.2 RG 1 w 760 440 m 800 310 l S 800 310 m 801.93 317.76 l S 800 310 m 794.04 315.34 l S Q
+BT /F1 9 Tf 0 0 0 rg 785 370 Td (GET/SET/DEL cache) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Length 3330 >>
+stream
+BT /F1 16 Tf 0 0 0 rg 100 790 Td (C4 Level 3 - Component \(Tasks API Service\)) Tj ET
+q 0.5 0.5 0.5 RG 1 1 1 rg 1 w 170 100 780 640 re B Q
+BT /F1 10 Tf 0 0 0 rg 180 725 Td (Tasks API Service \(.NET\) boundary) Tj ET
+q 0.2 0.2 0.2 RG 0.85 0.91 0.98 rg 1 w 10 450 140 90 re B Q
+BT /F1 11 Tf 0 0 0 rg 20 520 Td (API Gateway / LB) Tj ET
+BT /F1 9 Tf 0 0 0 rg 20 502 Td ([Container]) Tj ET
+BT /F1 9 Tf 0 0 0 rg 20 489 Td (Entry point) Tj ET
+q 0.2 0.2 0.2 RG 0.84 0.91 0.83 rg 1 w 200 430 190 130 re B Q
+BT /F1 11 Tf 0 0 0 rg 210 540 Td (Tasks Controller/Endpoints) Tj ET
+BT /F1 9 Tf 0 0 0 rg 210 522 Td ([Component]) Tj ET
+BT /F1 9 Tf 0 0 0 rg 210 509 Td (Accepts HTTP requests,) Tj ET
+BT /F1 9 Tf 0 0 0 rg 210 496 Td (validates input.) Tj ET
+q 0.2 0.2 0.2 RG 0.84 0.91 0.83 rg 1 w 440 430 170 130 re B Q
+BT /F1 11 Tf 0 0 0 rg 450 540 Td (Task Service) Tj ET
+BT /F1 9 Tf 0 0 0 rg 450 522 Td ([Component]) Tj ET
+BT /F1 9 Tf 0 0 0 rg 450 509 Td (CRUD business logic,) Tj ET
+BT /F1 9 Tf 0 0 0 rg 450 496 Td (cache management.) Tj ET
+q 0.2 0.2 0.2 RG 0.84 0.91 0.83 rg 1 w 680 520 180 120 re B Q
+BT /F1 11 Tf 0 0 0 rg 690 620 Td (Task Repository) Tj ET
+BT /F1 9 Tf 0 0 0 rg 690 602 Td ([Component]) Tj ET
+BT /F1 9 Tf 0 0 0 rg 690 589 Td (EF Core data access,) Tj ET
+BT /F1 9 Tf 0 0 0 rg 690 576 Td (CRUD operations.) Tj ET
+q 0.2 0.2 0.2 RG 0.84 0.91 0.83 rg 1 w 680 320 180 120 re B Q
+BT /F1 11 Tf 0 0 0 rg 690 420 Td (Cache Adapter) Tj ET
+BT /F1 9 Tf 0 0 0 rg 690 402 Td ([Component]) Tj ET
+BT /F1 9 Tf 0 0 0 rg 690 389 Td (Cache get/set/) Tj ET
+BT /F1 9 Tf 0 0 0 rg 690 376 Td (invalidate.) Tj ET
+q 0.2 0.2 0.2 RG 0.96 0.96 0.96 rg 1 w 360 220 200 90 re B Q
+BT /F1 11 Tf 0 0 0 rg 370 290 Td (DTO / Validation) Tj ET
+BT /F1 9 Tf 0 0 0 rg 370 272 Td ([Component]) Tj ET
+BT /F1 9 Tf 0 0 0 rg 370 259 Td (Request/response models.) Tj ET
+q 0.2 0.2 0.2 RG 0.97 0.81 0.8 rg 1 w 1000 520 150 120 re B Q
+BT /F1 11 Tf 0 0 0 rg 1010 620 Td (PostgreSQL) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1010 602 Td ([Container: DB]) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1010 589 Td (Tasks storage) Tj ET
+q 0.2 0.2 0.2 RG 0.88 0.84 0.9 rg 1 w 1000 320 150 120 re B Q
+BT /F1 11 Tf 0 0 0 rg 1010 420 Td (Redis Cache) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1010 402 Td ([Container: Cache]) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1010 389 Td (Tasks cache) Tj ET
+q 0.2 0.2 0.2 RG 1 w 150 495 m 200 495 l S 200 495 m 193.14 499.12 l S 200 495 m 193.14 490.88 l S Q
+BT /F1 8 Tf 0 0 0 rg 152 503 Td (HTTP /tasks) Tj ET
+q 0.2 0.2 0.2 RG 1 w 390 495 m 440 495 l S 440 495 m 433.14 499.12 l S 440 495 m 433.14 490.88 l S Q
+BT /F1 8 Tf 0 0 0 rg 400 503 Td (calls) Tj ET
+q 0.2 0.2 0.2 RG 1 w 610 520 m 680 565 l S 680 565 m 672.00 564.76 l S 680 565 m 676.46 557.82 l S Q
+BT /F1 8 Tf 0 0 0 rg 625 548 Td (CRUD) Tj ET
+q 0.2 0.2 0.2 RG 1 w 610 450 m 680 385 l S 680 385 m 677.78 392.69 l S 680 385 m 672.17 386.64 l S Q
+BT /F1 8 Tf 0 0 0 rg 620 410 Td (cache ops) Tj ET
+q 0.2 0.2 0.2 RG 1 w 460 430 m 460 310 l S 460 310 m 464.12 316.86 l S 460 310 m 455.88 316.86 l S Q
+BT /F1 8 Tf 0 0 0 rg 465 365 Td (uses) Tj ET
+q 0.2 0.2 0.2 RG 1 w 860 580 m 1000 580 l S 1000 580 m 993.14 584.12 l S 1000 580 m 993.14 575.88 l S Q
+BT /F1 8 Tf 0 0 0 rg 910 588 Td (SQL) Tj ET
+q 0.2 0.2 0.2 RG 1 w 860 380 m 1000 380 l S 1000 380 m 993.14 384.12 l S 1000 380 m 993.14 375.88 l S Q
+BT /F1 8 Tf 0 0 0 rg 890 388 Td (Redis protocol) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Pages /Kids [6 0 R 7 0 R 8 0 R] /Count 3 >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 1190 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 2 0 R >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 1190 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 3 0 R >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 1190 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 4 0 R >>
+endobj
+9 0 obj
+<< /Type /Catalog /Pages 5 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000001514 00000 n 
+0000003862 00000 n 
+0000007244 00000 n 
+0000007313 00000 n 
+0000007440 00000 n 
+0000007567 00000 n 
+0000007694 00000 n 
+trailer
+<< /Size 10 /Root 9 0 R >>
+startxref
+7743
+%%EOF
